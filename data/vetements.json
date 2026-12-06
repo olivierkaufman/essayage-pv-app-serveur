@@ -1,0 +1,23 @@
+[
+  {
+    "id": "v01",
+    "nom": "Robe Janet Pompom Nil",
+    "categorie": "robe",
+    "photo": "janet-pompom-nil.jpg",
+    "urlFiche": "https://www.paule-vasseur.com"
+  },
+  {
+    "id": "v02",
+    "nom": "Robe Kyoto faïence",
+    "categorie": "robe",
+    "photo": "kyoto-faience-marine.jpg",
+    "urlFiche": "https://www.paule-vasseur.com"
+  },
+  {
+    "id": "v03",
+    "nom": "Robe Emi Kyoto aqua",
+    "categorie": "robe",
+    "photo": "emi-kyoto-aqua.jpg",
+    "urlFiche": "https://www.paule-vasseur.com"
+  }
+]

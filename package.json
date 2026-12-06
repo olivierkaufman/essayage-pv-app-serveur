@@ -1,0 +1,29 @@
+{
+  "name": "essayage-pv-app-serveur",
+  "version": "1.0.0",
+  "description": "Serveur du salon d’essayage virtuel Paule Vasseur : catalogue et essayages par IA (FASHN)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olivierkaufman/essayage-pv-app-serveur.git"
+  },
+  "bugs": {
+    "url": "https://github.com/olivierkaufman/essayage-pv-app-serveur/issues"
+  },
+  "homepage": "https://github.com/olivierkaufman/essayage-pv-app-serveur#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "multer": "^2.5.0"
+  },
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
